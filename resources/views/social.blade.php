@@ -57,9 +57,19 @@
             Visit UCC on Instagram
         </a>
 
-        <p class="embed-note">
-            Visit UCC's Instagram page to explore its latest posts.
-        </p>
+        {{-- Instagram's official embed (blockquote + embed.js).
+             If the script can't load, the link inside the blockquote still shows. --}}
+        <div class="social-embed">
+            <blockquote
+                class="instagram-media"
+                data-instgrm-permalink="https://www.instagram.com/uccjamaica/"
+                data-instgrm-version="14"
+                style="margin:0 auto; max-width:540px; width:100%;">
+                <a href="https://www.instagram.com/uccjamaica/" target="_blank" rel="noopener noreferrer">
+                    View @uccjamaica on Instagram
+                </a>
+            </blockquote>
+        </div>
     </div>
 
     <div class="social-card">
@@ -75,11 +85,23 @@
             Visit UCC on X
         </a>
 
-        <p class="embed-note">
-            Visit UCC on X to view its latest announcements.
-        </p>
+        {{-- X's official timeline embed (anchor + widgets.js).
+             If the timeline can't load, the anchor stays as a normal link. --}}
+        <div class="social-embed">
+            <a
+                class="twitter-timeline"
+                data-height="450"
+                data-dnt="true"
+                href="https://twitter.com/uccjamaica">
+                Posts by @uccjamaica
+            </a>
+        </div>
     </div>
 
 </section>
+
+{{-- Official embed scripts for Instagram and X --}}
+<script async src="https://www.instagram.com/embed.js"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 @endsection
