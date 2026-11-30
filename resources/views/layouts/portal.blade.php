@@ -72,7 +72,7 @@
         aria-label="Send an email to the Head of Department"
     >
         <span aria-hidden="true">✉</span>
-        Email HOD
+        Email HOD &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      
     </a>
 
     <!-- PWA Service Worker Registration -->
