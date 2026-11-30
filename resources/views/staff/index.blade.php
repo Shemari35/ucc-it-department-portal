@@ -49,7 +49,7 @@
             @if ($member->phone)
                 <p>
                     <strong>Phone:</strong>
-                    <a href="tel:{{ $member->phone }}">
+                    <a href="tel:{{ preg_replace('/[^0-9+]/', '', $member->phone) }}">
                         {{ $member->phone }}
                     </a>
                 </p>
