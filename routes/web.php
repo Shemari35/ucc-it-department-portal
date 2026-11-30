@@ -38,7 +38,7 @@ Route::middleware('auth')->group(function () {
 
 // Admin routes - require login
 Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(function () {
-    Route::resource('courses', AdminCourseController::class);
+    Route::resource('courses', AdminCourseController::class)->except(['show']);
 
     Route::resource('staff', AdminStaffController::class)->except(['show']);
 
