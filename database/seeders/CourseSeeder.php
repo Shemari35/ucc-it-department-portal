@@ -80,6 +80,49 @@ class CourseSeeder extends Seeder
                 'prerequisites' => 'CIT102',
                 'description' => 'Covers software development processes, testing, maintenance and project management.',
             ],
+            [
+                'course_code' => 'ITT101',
+                'course_name' => 'Introduction to Information Technology',
+                'credits' => 3,
+                'prerequisites' => 'None',
+                'description' => 'An introduction to information technology, computer systems, software and the role of IT in modern organisations.',
+            ],
+            [
+                'course_code' => 'ITT201',
+                'course_name' => 'Database Management Systems',
+                'credits' => 3,
+                'prerequisites' => 'CIT102',
+                'description' => 'Very Adanced relational database concepts, Advanced Query Languages, Advanced database design and database management.',
+            ],
+            [
+                'course_code' => 'ITT203',
+                'course_name' => 'Computer Networks',
+                'credits' => 3,
+                'prerequisites' => 'ITT101',
+                'description' => 'Explores computer networking concepts, network devices, protocols, addressing and network communication.',
+            ],
+            [
+                'course_code' => 'ITT301',
+                'course_name' => 'Web Application Development',
+                'credits' => 3,
+                'prerequisites' => 'CIT105',
+                'description' => 'Explores Web Development Using MVC Architecure. Build Apps using frameworks based on JavaScript, PHP and Python to Develop Dynamic Database-Driven Web-Apps.',
+            ],
+            [
+                'course_code' => 'ITT302',
+                'course_name' => 'Cybersecurity Fundamentals',
+                'credits' => 3,
+                'prerequisites' => 'ITT203',
+                'description' => 'Introduces cybersecurity principles, common threats, vulnerabilities, security controls and risk management.',
+            ],
+            [
+                'course_code' => 'ITT303',
+                'course_name' => 'Systems Analysis and Design',
+                'credits' => 3,
+                'prerequisites' => 'ITT101',
+                'description' => 'Examines systems development methodologies, requirements gathering, modelling and system design.',
+            ],            
+
         ];
 
         foreach ($courses as $course) {
