@@ -57,7 +57,7 @@ Features include:
 - Service Worker registration.
 - Offline fallback page.
 - Application display configuration.
-- Application icons (to be finalised).
+- Application icons.
 
 ## Database
 
