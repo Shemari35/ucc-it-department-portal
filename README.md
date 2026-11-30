@@ -129,6 +129,9 @@ Create a MySQL database named:
 
 Update the database configuration in your `.env` file with your local MySQL credentials.
 
+Make sure to add the admin password to your `.env` file or `AdminSeeder` will fail to create the admin account for testing purposes.
+`ADMIN_PASSWORD = "password_of_your_choosing_here" `
+
 ### 6. Run migrations and seeders
 
 ```bash
