@@ -21,6 +21,7 @@
 </section>
 
 <section class="welcome-section">
+    <div class="admissions-content">
     <h2>About the IT Department</h2>
 
     <p>
@@ -29,6 +30,7 @@
         opportunities to develop technical knowledge, practical
         skills and professional experience in computing and technology.
     </p>
+    </div>
 </section>
 
 <section class="features-section">

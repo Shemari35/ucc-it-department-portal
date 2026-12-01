@@ -1,3 +1,9 @@
+@extends('layouts.portal')
+
+@section('title', 'Reset Password | UCC IT Portal')
+
+@section('content')
+
 <x-guest-layout>
     <form method="POST" action="{{ route('password.store') }}">
         @csrf
@@ -37,3 +43,5 @@
         </div>
     </form>
 </x-guest-layout>
+
+@endsection
