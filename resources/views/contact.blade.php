@@ -34,7 +34,6 @@
     @if ($errors->any())
         <div class="error-message">
             <strong>Please correct the following errors:</strong>
-
             <ul>
                 @foreach ($errors->all() as $error)
                     <li>{{ $error }}</li>
@@ -43,7 +42,10 @@
         </div>
     @endif
 
-    <form action="{{ route('contact.store') }}" method="POST" class="contact-form">
+    <form action="{{ route('contact.store') }}"
+          method="POST"
+          class="contact-form"
+          novalidate>
 
         @csrf
 
@@ -56,16 +58,22 @@
             placeholder="Enter your full name"
             required
         >
+        @error('name')
+            <p class="field-error">{{ $message }}</p>
+        @enderror
 
         <label for="email">Email Address</label>
         <input
-            type="email"
+            type="text"
             id="email"
             name="email"
             value="{{ old('email') }}"
             placeholder="Enter your email address"
             required
         >
+        @error('email')
+            <p class="field-error">{{ $message }}</p>
+        @enderror
 
         <label for="subject">Subject</label>
         <input
@@ -76,6 +84,9 @@
             placeholder="Enter the subject of your enquiry"
             required
         >
+        @error('subject')
+            <p class="field-error">{{ $message }}</p>
+        @enderror
 
         <label for="message">Message</label>
         <textarea
@@ -85,6 +96,9 @@
             placeholder="Type your message here..."
             required
         >{{ old('message') }}</textarea>
+        @error('message')
+            <p class="field-error">{{ $message }}</p>
+        @enderror
 
         <button type="submit" class="contact-submit-button">
             Send Message
@@ -95,3 +109,4 @@
 </section>
 
 @endsection
+

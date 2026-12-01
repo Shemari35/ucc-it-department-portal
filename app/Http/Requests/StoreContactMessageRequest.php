@@ -15,7 +15,7 @@ class StoreContactMessageRequest extends FormRequest
     {
         return [
             'name' => 'required|string|max:255',
-            'email' => 'required|email:rfc|max:255',
+            'email' => 'required|email:rfc,dns|max:255',
             'subject' => 'required|string|max:255',
             'message' => 'required|string|max:5000',
         ];
@@ -27,6 +27,7 @@ class StoreContactMessageRequest extends FormRequest
             'name.required' => 'Please enter your name.',
             'email.required' => 'Please enter your email address.',
             'email.email' => 'Please enter a valid email address, such as name@example.com.',
+            'email.dns' => 'Please enter an email address with a valid domain.',
             'subject.required' => 'Please enter a subject.',
             'message.required' => 'Please enter your message.',
         ];
