@@ -169,9 +169,71 @@ Open the application at:
 
 ## Team Contributions
 
-This project is being developed collaboratively. Both team members are expected to contribute to the application through development tasks, testing, documentation, and GitHub commits.
+### Dominique Warren - ID#20234223
+- Contributed to the planning and overall development of the Laravel application.
+- Developed and configured the database structure, migrations, models, and seeders.
+- Implemented public-facing pages and navigation.
+- Developed course and staff functionality.
+- Implemented administrator functionality for managing courses, staff, and contact messages.
+- Configured authentication and administrator access control.
+- Implemented and tested the courses API endpoint.
+- Configured and tested the Progressive Web App (PWA), including the manifest, service worker, and offline page.
+- Performed functional testing and troubleshooting.
+- Contributed to the README and project documentation.
+- Used Git and GitHub for version control and collaborative development.
 
-Individual contributions will be documented in the project submission.
+### Courtney Web - ID#
+- Contributed to the planning and development of the Laravel application.
+- Assisted with implementation and testing of required application features.
+- Contributed to reviewing the database and application functionality.
+- Assisted with user interface and usability improvements.
+- Participated in functional testing and troubleshooting.
+- Contributed to project documentation and final project review.
+- Used Git and GitHub to contribute to the shared project repository.
+
+### Shared Responsibilities
+
+Both of us contributed to:
+- Planning and reviewing the project requirements.
+- Testing the application and identifying errors.
+- Reviewing and debugging application functionality.
+- Reviewing the completed system against the assignment requirements.
+- Preparing project documentation and presentation materials.
+- Reviewing the final application before submission.
+- Collaborating through GitHub for version control.
+
+## AI Use Statement and Prompt Log
+
+### AI Use Statement
+
+ChatGPT was used as an AI assistance tool during the development of the UCC IT Department Portal.
+
+AI assistance was used for planning, explanations, code drafting, debugging, troubleshooting, documentation feedback and understanding Laravel, PHP, MySQL, Blade, CSS, JavaScript, Git, GitHu, and Progressive Web App (PWA) concepts.
+
+AI-generated suggestions were not accepted without review. Code and recommendations were examined, adapted to the requirements of the project and tested in the development environment. Where suggestions did not match the project's requirements or existing implementation, they were changed or rejected.
+
+The development team remained responsibe for making implementation decisions, testing the application, understanding the final code, and ensuring that the completed system met the assignment requirements.
+
+### AI Prompt Log
+
+| AI Tool | What Was Asked | Why It Was Asked | What Was Kept, Changed or Rejected and Why |
+|---|---|---|---|
+| ChatGPT (OpenAI) | Explain Laravel project setup, configuration, and development concepts. | To understand the Laravel framework and establish the development environment. | Explanations and relevant setup guidance were used and adapted to the project's XAMPP and MySQL environment. |
+| ChatGPT (OpenAI) | Explain Laravel MVC, routes, controllers, models, migrations, seeders, and Blade templates. | To understand how the different parts of the application work together. | Explanations were used to improve understanding and guide implementation. |
+| ChatGPT (OpenAI) | Help draft database migrations, models, and seeders for courses, staff, messages, and users. | To establish the application's database structure and sample data. | Code suggestions were reviewed, adapted to the project requirements, and tested using Laravel. |
+| ChatGPT (OpenAI) | Help develop public pages, course listings, course details, staff directory, admissions, social media, and contact functionality. | To implement the required public-facing portal features. | Relevant code and design suggestions were adapted to the application's existing structure and tested. |
+| ChatGPT (OpenAI) | Help implement administrator functionality for courses, staff, and contact messages. | To implement the required administrative CRUD functionality. | Suggestions were adapted to the project's controllers, routes, validation, and database structure and then tested. |
+| ChatGPT (OpenAI) | Explain authentication, sessions, middleware, and administrator route protection. | To understand how administrator access should be restricted. | The relevant authentication and middleware approach was implemented and tested. |
+| ChatGPT (OpenAI) | Help troubleshoot PHP, Laravel, Composer, MySQL, routing, and application errors. | To identify and resolve development problems. | Troubleshooting suggestions were evaluated and tested. Solutions that did not apply to the project were changed or rejected. |
+| ChatGPT (OpenAI) | Suggest improvements to CSS, page layouts, navigation, forms, cards, and responsive design. | To improve the appearance and usability of the portal. | Design suggestions were reviewed and adapted while maintaining the project's chosen visual design. |
+| ChatGPT (OpenAI) | Explain how to configure the Progressive Web App, including the manifest, service worker, and offline page. | To satisfy the PWA requirements of the assignment. | Relevant configuration and implementation guidance was used, adapted, and tested locally. |
+| ChatGPT (OpenAI) | Explain how to create and test the `/api/courses` JSON endpoint. | To satisfy the API requirement and understand how the endpoint works. | The endpoint was implemented and tested to confirm that course records were returned as JSON. |
+| ChatGPT (OpenAI) | Explain Git and GitHub commands for repository setup, commits, branches, and pushing changes. | To manage the project's source code and collaborate through GitHub. | Git commands and workflow guidance were used and adapted to the team's repository. |
+| ChatGPT (OpenAI) | Provide feedback on README structure and project documentation. | To improve the organisation and clarity of the project documentation. | Suggestions were reviewed and adapted to accurately describe the completed project. |
+
+### Responsible Use of AI
+
+AI was used as a development assistance and learning tool rather than as a replacement for the team's own work. The team reviewed and tested AI-assisted code before incorporating it into the project. The team is responsible for understanding the implementation and being able to explain the application's functionality during the project demonstration and assessment.
 
 ## Repository
 
