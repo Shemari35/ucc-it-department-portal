@@ -104,7 +104,7 @@
             Update Staff Member
         </button>
 
-        <a href="{{ route('admin.staff.index') }}" class="cancel-button">
+        <a href="{{ route('admin.staff.index') }}" class="back-button">
             Cancel
         </a>
 

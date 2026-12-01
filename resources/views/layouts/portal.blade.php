@@ -40,6 +40,7 @@
                         <a href="{{ route('admin.courses.index') }}">Manage Courses</a>
                         <a href="{{ route('admin.staff.index') }}">Manage Staff</a>
                         <a href="{{ route('admin.messages.index') }}">Messages</a>
+                        <a href="{{ route('admin.users.index') }}">Users</a>
                     @endif
 
                     <form method="POST" action="{{ route('logout') }}">

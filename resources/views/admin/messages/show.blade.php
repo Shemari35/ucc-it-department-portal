@@ -43,7 +43,7 @@
 
     <a
         href="{{ route('admin.messages.index') }}"
-        class="cancel-button"
+        class="back-button"
     >
         Back to Messages
     </a>

@@ -7,7 +7,6 @@
     $maxCredits = max(1, $coursesByCredits->max());
 @endphp
 
-
 <div class="admin-container dashboard">
 
     {{-- ===== Welcome ===== --}}
@@ -56,6 +55,8 @@
                 <a href="{{ route('admin.courses.index') }}" class="quick-action">Manage courses</a>
                 <a href="{{ route('admin.staff.index') }}" class="quick-action">Manage staff</a>
                 <a href="{{ route('admin.messages.index') }}" class="quick-action">Read messages</a>
+                <a href="{{ route('admin.users.create') }}" class="quick-action">+ Create a user</a>
+                <a href="{{ route('admin.users.index') }}" class="quick-action">Manage users</a>
             </div>
         </section>
     @endif

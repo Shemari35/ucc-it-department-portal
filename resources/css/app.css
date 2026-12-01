@@ -939,6 +939,7 @@ footer p {
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s ease;
+    text-align: center;
 }
 
 .back-button:hover {
@@ -1180,3 +1181,29 @@ footer p {
 
 }
 
+/* ===== USER ACCOUNTS ===== */
+.checkbox-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+}
+.admin-form .checkbox-field input {
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    margin: 0;
+}
+.role-badge {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #475569;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.role-admin {
+    background: #003366;
+    color: white;
+}

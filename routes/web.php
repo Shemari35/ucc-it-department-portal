@@ -3,6 +3,7 @@
 use App\Http\Controllers\Admin\MessageController as AdminMessageController;
 use App\Http\Controllers\Admin\StaffController as AdminStaffController;
 use App\Http\Controllers\Admin\CourseController as AdminCourseController;
+use App\Http\Controllers\Admin\UserController as AdminUserController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\ContactController;
 use Illuminate\Support\Facades\Route;
@@ -48,6 +49,9 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
 
     Route::get('/messages/{message}', [AdminMessageController::class, 'show'])
         ->name('messages.show');
+
+    // User accounts are created by administrators (there is no public registration).
+    Route::resource('users', AdminUserController::class)->only(['index', 'create', 'store']);
 });
 
 // Authentication routes
