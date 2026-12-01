@@ -1,3 +1,4 @@
+
 <?php
 
 namespace App\Http\Controllers;
@@ -12,7 +13,7 @@ class ContactController extends Controller
         // Save the validated contact form information.
         Message::create($request->validated());
 
-        // Return to the contact page with a success message.
+        // Redirect back to the contact page with a success message.
         return redirect()->route('contact')
             ->with('success', 'Your message has been sent successfully.');
     }
