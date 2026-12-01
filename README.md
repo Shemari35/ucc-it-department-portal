@@ -1,7 +1,7 @@
 # UCC IT Department Portal
-## Dominique Warren - 20234223
-## Yours
-## Duo_5
+Dominique Warren - 20234223
+Yours
+Duo_5
 ## Project Overview
 
 The UCC IT Department Portal is a web-based application developed for the University of the Commonwealth Caribbean (UCC) IT Department. It provides students and visitors with access to information about IT courses, faculty and staff, admissions and department contact information.
