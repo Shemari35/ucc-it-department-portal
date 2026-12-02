@@ -25,7 +25,7 @@ class StaffSeeder extends Seeder
                 'department' => 'Information Technology',
                 'email' => 'karen.williams@ucc.edu.jm',
                 'phone' => '876-555-1002',
-                'photo' => 'staff/karen_williams.jpg',
+                'photo' => Null,
                 'bio' => 'Lecturer specialising in software development.',
             ],
             [
