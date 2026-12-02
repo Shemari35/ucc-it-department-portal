@@ -12,6 +12,7 @@ class DatabaseSeeder extends Seeder
             CourseSeeder::class,
             StaffSeeder::class,
             AdminSeeder::class,
+            messageSeeder::class,
         ]);
     }
 }

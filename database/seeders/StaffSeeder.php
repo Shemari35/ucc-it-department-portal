@@ -8,7 +8,7 @@ use App\Models\Staff;
 class StaffSeeder extends Seeder
 {
     public function run(): void
-    {
+    { 
         $staffMembers = [
             [
                 'name' => 'Dr. Michael Brown',
@@ -16,7 +16,7 @@ class StaffSeeder extends Seeder
                 'department' => 'Information Technology',
                 'email' => 'michael.brown@ucc.edu.jm',
                 'phone' => '876-555-1001',
-                'photo' => null,
+                'photo' => 'staff/michael_brown.jpg',
                 'bio' => 'Head of the Information Technology Department.',
             ],
             [
@@ -25,7 +25,7 @@ class StaffSeeder extends Seeder
                 'department' => 'Information Technology',
                 'email' => 'karen.williams@ucc.edu.jm',
                 'phone' => '876-555-1002',
-                'photo' => null,
+                'photo' => 'staff/karen_williams.jpg',
                 'bio' => 'Lecturer specialising in software development.',
             ],
             [
@@ -34,7 +34,7 @@ class StaffSeeder extends Seeder
                 'department' => 'Information Technology',
                 'email' => 'david.johnson@ucc.edu.jm',
                 'phone' => '876-555-1003',
-                'photo' => null,
+                'photo' => 'staff/david_johnson.jpg',
                 'bio' => 'Lecturer specialising in computer networking.',
             ],
             [
@@ -43,7 +43,7 @@ class StaffSeeder extends Seeder
                 'department' => 'Information Technology',
                 'email' => 'lisa.thompson@ucc.edu.jm',
                 'phone' => '876-555-1004',
-                'photo' => null,
+                'photo' => 'staff/lisa_thompson.jpg',
                 'bio' => 'Lecturer specialising in database management.',
             ],
             [
@@ -52,7 +52,7 @@ class StaffSeeder extends Seeder
                 'department' => 'Information Technology',
                 'email' => 'andre.campbell@ucc.edu.jm',
                 'phone' => '876-555-1005',
-                'photo' => null,
+                'photo' => 'staff/andre_campbell.jpg',
                 'bio' => 'Provides technical support for the department.',
             ],
         ];
